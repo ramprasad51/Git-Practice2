@@ -7,3 +7,8 @@ Day 1
 -Learned git commit
 -Learned git log
 -Learned git diff
+
+Day 2
+-Learned how Git tracks file changes
+-Learned Staging area
+-Practiced commit history
