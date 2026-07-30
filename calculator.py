@@ -1,3 +1,4 @@
+import math
 print("simple calculator")
 a=int(input("Enter first number: "))
 b=int(input("Enter second number: "))
@@ -8,4 +9,5 @@ print("Division=",a/b)
 print("Modulus=",a%b)
 print("Exponent=",a**b)
 print("Floor Division=",a//b)
+print("Square root of first number=",math.sqrt(a))
 print("Thank you for using this calculator!")
