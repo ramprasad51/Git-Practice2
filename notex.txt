@@ -11,5 +11,6 @@ Day 1
 Day 2
 -Learned how Git tracks file changes
 -Learned Staging area
--Practiced commit historyVersion 1.1 changes.
-Master branch improvement
+-Practiced commit history Version 1.1 changes.
+Learning git-rebase Part-1
+(Add rebase notes part-1)
